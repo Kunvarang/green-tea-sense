@@ -342,7 +342,7 @@ button[aria-pressed=true] { background: color-mix(in oklab, var(--s1) 14%, var(-
   .maptop { justify-content: space-between; margin-bottom: 8px; } .board { flex: 1; margin: 0; grid-template-columns: 192px minmax(0, 1fr) 328px; grid-template-rows: 60px 1fr; } .board .row button { min-height: 28px; padding: 2px 8px; font-size: 13px; } .board .pane { overflow: visible; }
   .board .tabs { gap: 0; } .board .tabs button { padding: 2px 9px; } #teas button { min-height: 0; height: clamp(28px, 4.3dvh, 36px); }
   .sigwrap { flex: 1; display: grid; grid-template-columns: 176px minmax(0, 1fr); gap: 12px; min-height: 440px; } .sig { height: auto; min-height: 0; } #pick { align-content: start; gap: 0; margin: 0; }
-  #gcms td, #gcms th { height: clamp(18px, calc((100dvh - 232px) / 21), 32px); } #cm th, #cm td, #cm button { height: clamp(24px, calc((100dvh - 326px) / 11), 40px); }
+  #gcms td, #gcms th { height: clamp(18px, calc((100dvh - 270px) / 21), 32px); } #cm th, #cm td, #cm button { height: clamp(24px, calc((100dvh - 326px) / 11), 40px); }
 }
 @media (max-width: 1099px) {
   #shell { display: block; } #side-nav { position: static; height: auto; border: 0; border-bottom: 1px solid var(--line); padding: 12px 16px; display: grid; grid-template-columns: 1fr auto; align-items: center; } #logo { margin: 0; } #logo + p { display: none; }
@@ -377,7 +377,7 @@ button.cyc { min-height: 24px; padding: 0 6px; font-size: 12px; margin-left: 4px
 @media (max-width: 700px) { .have > span { white-space: normal !important; overflow: visible !important; line-height: 16px; } #gcms .c2 { width: 128px !important; } #gcms .nm { white-space: normal !important; font-size: 11px; line-height: 12px; } #gcms th, #gcms th * { font-size: 10px; padding: 0 !important; text-overflow: clip !important; overflow: visible !important; } }
 @media (max-width: 1099px) { .gcwrap { grid-template-columns: minmax(0, 1fr); } #stepbox .votes { grid-template-columns: minmax(0, 1fr); } }
 .gckey { margin: 4px 0; } .weakkey { background: repeating-linear-gradient(45deg, var(--paper) 0 3px, var(--s1) 3px 5px) !important; }  .gcread { display: grid; grid-template-columns: 76px 140px 64px 1fr; gap: 0 12px; align-items: center; margin-top: 4px; } .ruler { position: relative; height: 8px; border-radius: 4px; background: var(--line); } .ruler i { display: block; height: 100%; border-radius: 4px; background: var(--s1); } .ruler u { position: absolute; top: -3px; bottom: -3px; border-left: 2px solid var(--ink); }
-@media (min-width: 1100px) { #gcms td, #gcms th { height: clamp(18px, calc((100dvh - 256px) / 21), 32px); } } @media (max-width: 619px) { #gcms td button:not([aria-pressed=true]) { color: transparent; } .gcread { grid-template-columns: 76px 1fr 60px; } .gcread > span:nth-child(4n) { grid-column: 1 / -1; } .g84 { grid-template-columns: 72px repeat(12, minmax(0, 1fr)); } .g84 small { font-size: 9px; } }
+@media (min-width: 1100px) { #gcms td, #gcms th { height: clamp(18px, calc((100dvh - 290px) / 21), 32px); } } @media (max-width: 619px) { #gcms td button:not([aria-pressed=true]) { color: transparent; } .gcread { grid-template-columns: 76px 1fr 60px; } .gcread > span:nth-child(4n) { grid-column: 1 / -1; } .g84 { grid-template-columns: 72px repeat(12, minmax(0, 1fr)); } .g84 small { font-size: 9px; } }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }
 .fuzzy { display: grid; grid-template-columns: auto minmax(0, 1fr) 32px; gap: 4px 8px; align-items: center; font-size: 12px; line-height: 15px; margin: 4px 0; } .fuzzy > span:first-child, .fuzzy > span { white-space: nowrap; } #groupkind { margin: 0; } .fuzzy b { text-align: right; } .mix { display: flex; height: 12px; gap: 1px; } .mix i:first-child { border-radius: 3px 0 0 3px; } .mix i:last-child { border-radius: 0 3px 3px 0; }
 #mixbrain { display: grid; gap: 4px; margin: 6px 0 0; } #mixbrain .row { margin: 0; gap: 6px; } #mixbrain .row:not(:has(button)) { display: none; } #mixbrain .soft { min-width: 210px; font-size: 13px; } #mixbrain button { min-height: 28px; padding: 2px 8px; font-size: 13px; line-height: 18px; } #mixbrain small { color: var(--soft); } #mixnotes { margin: 4px 0; } #blend .half { margin-top: 8px; } #blend .stat b { font-size: 30px; line-height: 36px; } #seen .tag { height: 20px; padding: 0 6px; border-left-width: 4px; font-size: 12px; margin: 1px 0; } #seen .tag::before { display: none; } .read { font-size: 12px; line-height: 17px; }
@@ -388,6 +388,11 @@ button.cyc { min-height: 24px; padding: 0 6px; font-size: 12px; margin-left: 4px
 .read { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 6px 12px; margin: 8px 0; font-size: 13px; line-height: 19px; } .read dt { font-weight: 600; } .read dd { margin: 0; color: var(--soft); } #seen p { margin: 4px 0; font-size: 13px; line-height: 19px; } #seen b { padding: 1px 6px; border-radius: 4px; font-weight: 600; } .lead { margin: 0; }
 .why button { min-height: 28px; padding: 2px 8px; font-size: 13px; }
 @media (min-width: 1000px) and (max-height: 800px) { #predict:has(#ptools:not([hidden])) #sample { display: none; } #pout .how, #pout .verdict { margin: 4px 0; } #pout .verdict { padding-top: 4px; } } @media (max-width: 619px) { .brains { grid-template-columns: repeat(2, minmax(0, 1fr)); } #mixbrain .soft { min-width: 100%; } }
+#gctab { width: fit-content; margin-bottom: 4px; } #gcfound > .help { margin: 0 0 4px; } @media (min-width: 1000px) and (max-height: 760px) { #gcside .gcbars button { min-height: 23px; } } #smells { width: 100%; table-layout: fixed; border-collapse: separate; border-spacing: 3px; margin: 0 0 8px; } #smells td, #smells th { padding: 0; border: 0; font-weight: 400; } #smells tr > :first-child { width: 220px; } #smells tr > :not(:first-child) { width: auto; }
+#smells button { width: 100%; min-height: clamp(26px, calc((100dvh - 330px) / 11), 40px); padding: 0 6px; border: 1px solid transparent; border-radius: 6px; font-size: 13px; line-height: 16px; color: var(--ink); } #smells th button { background: none; } #smells tr > th:first-child button { text-align: left; } #smells button[aria-pressed=true] { border-color: var(--ink); font-weight: 600; } #smells button:hover { border-color: var(--mute); }
+#aside { padding: 12px 16px; } #aside h3, #aside p { margin: 0 0 4px; } .arow { display: grid; grid-template-columns: 172px minmax(0, 1fr) 26px; gap: 8px; align-items: center; margin: 4px 0; font-size: 12px; line-height: 15px; } .arow small { display: block; color: var(--soft); font-size: 12px; } .arow b { text-align: right; }
+#aside .t { display: block; height: 8px; border-radius: 3px; background: var(--raise); } #aside .t i { display: block; height: 100%; border-radius: 3px; background: var(--s1); } .taste { width: 100%; border-collapse: collapse; font-size: 12px; line-height: 16px; } .taste th { width: 64px; padding: 1px 0; border: 0; text-align: left; font-weight: 400; } .taste tr:first-child th { width: auto; color: var(--soft); } .taste td { padding: 1px 8px 1px 0; border: 0; } .taste td > span { display: grid; grid-template-columns: 1fr 12px; gap: 6px; align-items: center; } .taste td b { font-weight: 500; text-align: right; }
+@media (max-width: 1000px) { .gcwrap:has(#smells) { grid-template-columns: minmax(0, 1fr); } } @media (max-width: 619px) { #smells { border-spacing: 2px; } #smells tr > :first-child { width: 92px; } #smells button { font-size: 11px; line-height: 13px; padding: 0 2px; } }
 /* ---------- Green Tea Sense เวอร์ชันคาเฟ่: เนื้อหาและขนาดเหมือนหน้าแล็บ เปลี่ยนแค่หน้าตา ---------- */
 :root:root:root { --bg: #fbf7e9; --paper: #fffdf5; --raise: #f0ebd6; --ink: #26351c; --soft: #59634b; --line: #ddd8bd; --mute: #a5a88c; --s1: #55791f; --s2: #a9714a; --s3: #44709f; --bad: #a8452c; --table: #64803d; --milk: #f7f2df; --leaf: #2f4519; --wood: #e0c195; }
 h2, .page h3 { font-family: Mali, "IBM Plex Sans Thai Looped", sans-serif; }
@@ -557,10 +562,18 @@ body.home { overflow-x: hidden; }
   <p class="help">คะแนนได้จากการเลือกเซนเซอร์ด้วยชุดเทรนในแต่ละรอบ จึงไม่สูงเกินจริง ชุดที่แสดงเลือกจากข้อมูลทั้งหมด ข้อมูลมี 30 ขวด ต่างกัน 1 ถึง 2 ขวดยังสรุปไม่ได้ และควรทดสอบซ้ำกับข้อมูลใหม่ก่อนถอดเซนเซอร์จริง</p></div>
 </section></div>
 <div class="page" id="d-gc" hidden><section id="gc">
-  <h2>สารที่พบใน GC-MS</h2>
+  <h2>สารที่พบใน GC-MS</h2><div class="tabs" id="gctab"><button value="found" aria-pressed="true">สารที่พบ</button><button value="aroma" aria-pressed="false">กลิ่นของชา</button></div>
+  <div id="gcfound">
   <p class="help" id="gctext" role="status">สีเข้มคือพบมาก ตัวเลขคือ % พื้นที่พีค กดช่องเพื่อดูรายละเอียด กดรหัสชาเพื่อเรียงลำดับ</p>
   <div class="gcwrap"><table id="gcms"></table><div class="panel" id="gcside" aria-live="polite"></div></div>
   <p class="help">ช่องลายคือเจอพีค แต่ตรงกับคลังสารไม่ถึง 80 จาก 100 ช่องว่างคือไม่พบ แสดง 20 สารที่คัดมา ไม่รวมสารที่มักมาจากพื้นหลัง เช่น siloxane และ dodecane แต่ละชาวัดแค่ 1 ครั้ง DF กับ EF วัดคนละรอบกับชาอื่น จึงเทียบข้ามกันตรง ๆ ไม่ได้ พีคใหญ่ไม่ได้แปลว่ากลิ่นแรง</p>
+</div>
+  <div id="gcaroma" hidden><p class="help"><b>วิธีอ่าน</b> ยิ่งเขียวเข้ม กลิ่นนั้นยิ่งน่าจะแรง กดช่องเพื่อดูว่ามาจากสารไหน และคนชิมบอกว่าอะไร ขีดคือไม่พบสารกลุ่มนั้น</p>
+  <div class="gcwrap"><div><table id="smells"></table>
+  <p class="help">คะแนนคำนวณจาก OAV = % พื้นที่พีค ÷ ค่าที่คนเริ่มได้กลิ่น × 100 แล้วแปลงเป็น 0–5 ตามสูตรใน Excel จึงเป็นค่าประมาณ ไม่ใช่ความเข้มข้นจริง</p>
+  <p class="help"><b>ผลคำนวณกับคนชิมไม่ได้ตรงกันเสมอ</b> เช่น กลิ่นดอกไม้ได้คะแนนสูงในหลายชา แต่ไม่มีชาไหนที่คนชิมให้คะแนนกลิ่นดอกไม้เลย GC-MS วัดจากผงชา ส่วนคนชิมดื่มชาที่ชงแล้ว</p>
+  <p class="help">DF และ EF วัดเดือนมีนาคม ชาอื่นวัดเดือนพฤษภาคม ความต่างบางส่วนจึงอาจมาจากการวัดคนละรอบ</p></div>
+  <div class="panel" id="aside" aria-live="polite"></div></div></div>
 </section></div>
 <div class="page" id="d-blend" hidden><section id="blend">
   <h2>ชาผสม</h2>
@@ -1195,16 +1208,18 @@ function teacher(m, x) {                                           // MLP ที
   const p = m.nets.map(([W1, b1, W2, b2]) => soft1(step(step(z, W1, b1).map(v => Math.max(0, v)), W2, b2))); return p[0].map((_, k) => mean(p.map(q => q[k])));
 }
 // ชื่อย่อ, ชื่อเต็ม, คำอธิบายที่เปิดเมื่อกด ?
-const BRAIN = {RFO: ["RF + OPLS-DA", "Random Forest (RF) + OPLS-DA", "OPLS"], RFP: ["RF + Purging", "Random Forest (RF) + Purging", "PURGE"], RF: ["RF + slope", "Random Forest (RF) + slope", "RF"], SVMO: ["SVM + OPLS-DA", "Support Vector Machine (SVM) + OPLS-DA", "SVM"],
+const BRAIN = {RFO: ["RF + OPLS-DA", "Random Forest (RF) + OPLS-DA", "OPLS"], RFP: ["RF + Purging", "Random Forest (RF) + Purging", "PURGE"], RFSP: ["RF Sampling + Purging", "Random Forest (RF) 2 ชุด: Sampling + Purging", "TWORF"], RF: ["RF + slope", "Random Forest (RF) + slope", "RF"], SVMO: ["SVM + OPLS-DA", "Support Vector Machine (SVM) + OPLS-DA", "SVM"],
   SVM: ["SVM", "Support Vector Machine (SVM)", "SVM"], LOGIT: ["Logistic", "Logistic regression", "LOGIT"], LDA: ["LDA", "Linear Discriminant Analysis (LDA)", "LDA"], CNN: ["1D CNN", "Convolutional Neural Network (1D CNN)", "CNN"], CALSTM: ["CALSTM", "Convolutional Attention LSTM (CALSTM)", "CALSTM"],
   TRANS: ["Transformer", "Transformer", "TRANS"], MDF: ["MDF", "Multimodal Data Fusion (MDF)", "MDF"], TEACH: ["MLP + GC-MS", "Multilayer Perceptron (MLP) + GC-MS", "TEACH"], MDCNN: ["MDCNN", "Dilated CNN + ภาพ GASF (MDCNN)", "MDCNN"]};
-const KINDS = [["คำนวณฟีเจอร์ให้โมเดล", ["RFO", "RFP", "RF", "SVMO", "SVM", "LOGIT", "LDA"]], ["เรียนจากสัญญาณเอง (deep learning)", ["CNN", "CALSTM", "TRANS"]], ["ใช้ข้อมูลหลายแบบ หรือภาพ", ["MDF", "TEACH", "MDCNN"]]];
+const KINDS = [["คำนวณฟีเจอร์ให้โมเดล", ["RFO", "RFP", "RFSP", "RF", "SVMO", "SVM", "LOGIT", "LDA"]], ["เรียนจากสัญญาณเอง (deep learning)", ["CNN", "CALSTM", "TRANS"]], ["ใช้ข้อมูลหลายแบบ หรือภาพ", ["MDF", "TEACH", "MDCNN"]]];
 const DEEP = Object.keys(NET), HEAVY = ["MDF", "MDCNN"];            // DEEP คิดนาน จึงคิดเมื่อใช้ ; HEAVY นานมาก ต้องกดก่อน
 const nick = (T, m) => m === "RF" && T !== TASKS.ten ? "Random Forest" : BRAIN[m][0], fullNick = (T, m) => m === "RF" && T !== TASKS.ten ? "Random Forest (RF)" : BRAIN[m][1];
+const half = (a, b) => a.map((v, k) => (v + b[k]) / 2), purgeOnly = D.nets.ten.RFSP.held;      // RFSP = เฉลี่ยคะแนนของป่า Sampling กับป่า Purging
+D.nets.ten.RFSP.held = purgeOnly.map((v, i) => Object.fromEntries(Object.entries(v).map(([c, p]) => [c, half(D.ten[i].pc[c], p)])));
 function addBrains(T, first, own, other, nets) {                   // first = โมเดลหลักที่หน้าอื่นใช้
   const n = T.classes.length, has = m => m === first || other[m] || nets[m];
   T.first = T.brain = first; T.brains = KINDS.flatMap(k => k[1]).filter(has);
-  T.score = (m, x, c) => m === first ? own(x) : m === "RF" ? trees(other.RF.trees, x, n) : m === "RFO" ? trees(nets.RFO.trees, x, n) : m === "RFP" ? c.purge && trees(nets.RFP.trees, [...x, ...c.purge], n)
+  T.score = (m, x, c) => m === first ? own(x) : m === "RF" ? trees(other.RF.trees, x, n) : m === "RFO" ? trees(nets.RFO.trees, x, n) : m === "RFP" ? c.purge && trees(nets.RFP.trees, [...x, ...c.purge], n) : m === "RFSP" ? c.purge && half(own(x), trees(nets.RFSP.trees, c.purge, n))
     : m === "SVM" ? svm(other.SVM, x, n) : m === "SVMO" ? curved(nets.SVMO, x, n) : m === "TEACH" ? teacher(nets.TEACH, x) : DEEP.includes(m) ? deep(m, nets[m], c.raw, n) : logistic(other[m], x);
   T.held = (m, i) => m === first ? T.vials[i].pc : (other[m] || nets[m]).held[i];      // คะแนนของโมเดลที่ไม่เคยเห็นขวดที่ i
   T.average = (m, i) => T.classes.map((_, k) => mean(T.use.map(c => T.held(m, i)[c][k])));
@@ -1506,11 +1521,17 @@ const STEP = {
   ANSWER: () => { const v = D.ten[ansV], top = p => CODES[p.indexOf(Math.max(...p))], end = top(v.p), pct = p => Math.round(100 * Math.max(...p)) + "%", row = (name, p, i) => `<li style="--i:${i}"><span>${name} <b>${fullName(top(p))}</b></span><span class="${top(p) === v.g ? "good" : "wrong"}">${top(p) === v.g ? "ถูก" : "ผิด"}</span><b>${pct(p)}</b></li>`;
     return `<h4>รวม 5 cycle เป็น 1 คำตอบ</h4><div class="row"><span class="soft">ชาจริงในขวด</span>${vialPick("ansvial", ansV)}</div><ol class="ask">${[2, 3, 4, 5, 6].map((c, i) => row(`cycle ${c} ทายว่า`, v.pc[c], i)).join("")}${row("เฉลี่ยทั้ง 5 cycle แล้วตอบ", v.p, 6)}</ol><p>${end === v.g ? `<b>ทายถูก</b> บาง cycle อาจทายผิด แต่พอเฉลี่ยคะแนนแล้วได้คำตอบที่ถูก` : `<b>ทายผิด</b> ชาจริงคือ ${fullName(v.g)} ได้คะแนน ${Math.round(100 * v.p[CODES.indexOf(v.g)])}% แพ้ ${fullName(end)} ที่ได้ ${pct(v.p)}`}</p><p class="help">ตัวเลข % คือคะแนนของคำตอบนั้น ผลนี้มาจาก Random Forest ที่ไม่เคยเห็นซ้ำที่ใช้ทดสอบ</p>`; },
 };
+ALGO.TWORF = ["Random Forest (RF) 2 ชุด: Sampling + Purging", "ให้ต้นไม้ 2 ชุดดูคนละช่วง แล้วเฉลี่ยคะแนน", "ชุดแรก 300 ต้นดูตอนดูดกลิ่น (Sampling) ชุดที่สองอีก 300 ต้นดูตอนไล่กลิ่น (Purging) แล้วเอาคะแนนมาเฉลี่ยกัน", "ต่างจาก RF + Purging ที่เอาฟีเจอร์สองช่วงมาต่อกันแล้วใช้ต้นไม้ชุดเดียว ไฟล์ที่ไม่มีช่วง Purging ใช้โมเดลนี้ไม่ได้",
+  free(appear(box(8, 25, 140, "Sampling: 300 ต้น"), 0) + appear(box(8, 115, 140, "Purging: 300 ต้น", "s3"), .6) + appear(stroke("M148 40L214 78M148 130L214 92", "mute", 2), 1.2) + appear(box(214, 70, 130, "เฉลี่ยคะแนน", "ink"), 1.6)) + again];
+ALGO.PURGE[3] = "เอาไปต่อท้ายฟีเจอร์เดิม คะแนนแทบไม่ต่าง (82.2% จาก 81.1%) แต่ถ้าแยกเป็นต้นไม้อีกชุดแล้วเฉลี่ยคะแนน ได้ผลดีกว่า โดยเฉพาะตอนทายขวดที่วัดคนละวัน";
+STEP.TWORF = () => { const v = D.ten[ansV], avg = held => CODES.map((_, k) => mean([2, 3, 4, 5, 6].map(c => held[c][k]))), row = (name, p, i) => { const m = Math.max(...p), g = CODES[p.indexOf(m)]; return `<li style="--i:${i}"><span>${name} <b>${fullName(g)}</b></span><span class="${g === v.g ? "good" : "wrong"}">${g === v.g ? "ถูก" : "ผิด"}</span><b>${Math.round(100 * m)}%</b></li>`; };
+  return `<h4>เฉลี่ยคะแนนของต้นไม้ 2 ชุด</h4><div class="row"><span class="soft">ชาจริงในขวด</span>${vialPick("ansvial", ansV)}</div><ol class="ask">${row("ชุด Sampling ทายว่า", avg(v.pc), 0)}${row("ชุด Purging ทายว่า", avg(purgeOnly[ansV]), 1)}${row("เฉลี่ย 2 ชุดแล้วตอบ", avg(D.nets.ten.RFSP.held[ansV]), 3)}</ol>${ALGO.TWORF[4]}<p>${ALGO.TWORF[2]}</p><p class="help">ตัวเลข % คือคะแนนของคำตอบนั้น ผลนี้มาจากโมเดลที่ไม่เคยเห็นซ้ำที่ใช้ทดสอบ</p>`; };
 const stepHtml = id => STEP[id] ? STEP[id]() : `<h4>${ALGO[id][0]}</h4><p><b>${ALGO[id][1]}</b></p>${ALGO[id][4]}<p>${ALGO[id][2]}</p><p class="help">${ALGO[id][3]}</p>`;
-const WAY = [["Random Forest (RF) + OPLS-DA", ["SIGNAL", "FEAT", "OPLS", "RF", "ANSWER"]], ["Random Forest (RF) + Purging", ["SIGNAL", "FEAT", "PURGE", "RF", "ANSWER"]], ["Random Forest (RF) + slope", ["SIGNAL", "FEAT", "RF", "ANSWER"]], ["Support Vector Machine (SVM) + OPLS-DA", ["SIGNAL", "FEAT", "OPLS", "SVM", "ANSWER"]],
+METHODS.splice(3, 0, ["", 83.3, 87.8, [], [], "ชุดหนึ่งดูช่วง Sampling อีกชุดดูช่วง Purging แล้วเฉลี่ยคะแนน ตอนเรียนจากซ้ำเดียวแล้วทายขวดที่วัดคนละวัน ถูกเฉลี่ย 13.8 จาก 20 ขวด เทียบกับ 10.0 ถ้าใช้ Sampling อย่างเดียว แต่ยังมีแค่ขวดชุดเดิม ต้องยืนยันกับขวดใหม่"]);
+const WAY = [["Random Forest (RF) + OPLS-DA", ["SIGNAL", "FEAT", "OPLS", "RF", "ANSWER"]], ["Random Forest (RF) + Purging", ["SIGNAL", "FEAT", "PURGE", "RF", "ANSWER"]], ["Random Forest (RF) 2 ชุด: Sampling + Purging", ["SIGNAL", "FEAT", "PURGE", "TWORF"]], ["Random Forest (RF) + slope", ["SIGNAL", "FEAT", "RF", "ANSWER"]], ["Support Vector Machine (SVM) + OPLS-DA", ["SIGNAL", "FEAT", "OPLS", "SVM", "ANSWER"]],
   ["Convolutional Neural Network (1D CNN)", ["SIGNAL", "CNN", "ANSWER"]], ["Convolutional Attention LSTM (CALSTM)", ["SIGNAL", "CNN", "CALSTM", "ANSWER"]], ["Multimodal Data Fusion (MDF)", ["SIGNAL", "GASF", "CALSTM", "MDCNN", "MDF", "ANSWER"]], ["Multilayer Perceptron (MLP) + GC-MS", ["SIGNAL", "FEAT", "TEACH", "ANSWER"]], ["Dilated CNN + ภาพ GASF (MDCNN)", ["SIGNAL", "GASF", "MDCNN", "ANSWER"]]];
 METHODS.filter(m => m.length > 1).forEach((m, i) => { [m[0], m[4]] = WAY[i]; });
-const STEP_NAME = {SIGNAL: "สัญญาณ", FEAT: "84 ฟีเจอร์", OPLS: "OPLS-DA คัด", PURGE: "เพิ่ม Purging", RF: "RF โหวต", SVM: "SVM แบ่งกลุ่ม", CNN: "CNN", CALSTM: "CALSTM", GASF: "ภาพ GASF", MDCNN: "MDCNN", MDF: "ผสาน (MDF)", TEACH: "MLP + ครู", ANSWER: "ชนิดชา"};
+const STEP_NAME = {SIGNAL: "สัญญาณ", FEAT: "84 ฟีเจอร์", OPLS: "OPLS-DA คัด", PURGE: "เพิ่ม Purging", TWORF: "เฉลี่ย 2 ชุด", RF: "RF โหวต", SVM: "SVM แบ่งกลุ่ม", CNN: "CNN", CALSTM: "CALSTM", GASF: "ภาพ GASF", MDCNN: "MDCNN", MDF: "ผสาน (MDF)", TEACH: "MLP + ครู", ANSWER: "ชนิดชา"};
 const plainMethods = methods; let shownMethod = null;
 methods = () => {
   plainMethods(); if (method !== shownMethod) { shownMethod = method; step = 1; }
@@ -1753,7 +1774,7 @@ showResults = () => {
 };
 
 // ---------- หน้าความแม่นยำ: ให้ตรงกับหน้าทำนาย ----------
-const WEB = ["RFO", "RFP", "RF", "SVMO", "CNN", "CALSTM", "MDF", "TEACH", "MDCNN"], ofRow = m => WEB[METHODS.filter(r => r.length > 1).indexOf(m)];
+const WEB = ["RFO", "RFP", "RFSP", "RF", "SVMO", "CNN", "CALSTM", "MDF", "TEACH", "MDCNN"], ofRow = m => WEB[METHODS.filter(r => r.length > 1).indexOf(m)];
 METHODS.filter(m => m.length > 1 && TASKS.ten.brains.includes(ofRow(m))).forEach(m => { const v = 100 * TASKS.ten.hits(ofRow(m)) / 30; m[1] = Math.min(m[1], v); m[2] = Math.max(m[2], v); });      // รวมผลของตัวที่ใช้ในเว็บเข้าไปในช่วง
 METHODS.find(m => ofRow(m) === "RF")[5] = "ขั้นตอนน้อยที่สุดในกลุ่มนี้ แต่คะแนนใกล้ตัวที่ดีที่สุด";
 const stepMethods = methods;
@@ -1807,10 +1828,27 @@ const gcPick = e => { const b = e.target.closest("[data-n]"), row = e.target.clo
 gcms = () => { plainGc(); const sort = $("gcms").onclick; $("gcms").onclick = e => { if (!gcPick(e)) sort(e); }; gcSide(); };
 $("gcside").onclick = gcPick;
 S.view = "12"; methods(); everything();
+// ---------- แท็บ "กลิ่นของชา" ในหน้า GC-MS ----------
+const SMELLS = ["ดอกไม้", "คั่ว ถั่ว", "มอลต์", "สาหร่าย", "หญ้า ใบเขียว", "ส้ม"], level = oav => Math.min(5, 1.25 * Math.log10(oav + 1));      // สเกล 0-5 ตาม Excel
+const strongest = (c, g) => (D.aroma[c] || []).find(x => x[1] === g);       // รายการเรียงจาก OAV มากไปน้อยแล้ว
+let aTea = "A", aGroup = "";
+function aroma() {
+  $("smells").innerHTML = `<tr><td></td>${SMELLS.map(g => `<th><button data-g="${g}" aria-pressed="${g === aGroup}">${g.replace("หญ้า ", "หญ้า<br>")}</button></th>`).join("")}</tr>` + CODES.map(c =>
+    `<tr><th><button data-c="${c}" aria-pressed="${c === aTea}">${fullName(c)}</button></th>${SMELLS.map(g => { const x = strongest(c, g), v = x ? level(x[4]) : 0;
+      return `<td><button data-c="${c}" data-g="${g}" aria-pressed="${c === aTea && g === aGroup}" aria-label="${fullName(c)} ${g} ${v.toFixed(1)} จาก 5" style="background:color-mix(in oklab, var(--s1) ${Math.round(v * 12)}%, var(--paper))">${x ? v.toFixed(1) : "–"}</button></td>`; }).join("")}</tr>`).join("");
+  const list = D.aroma[aTea].filter(x => x[4] >= 1 && (!aGroup || x[1] === aGroup)), taste = D.taste[aTea];
+  const bar = v => `<span class="t"><i style="width:${20 * v}%"></i></span>`;
+  $("aside").innerHTML = `<h3>${fullName(aTea)}</h3><p class="help"><b>สารที่ให้กลิ่น${aGroup ? "กลุ่ม" + aGroup : "แรงสุด"}</b> (คะแนน 0–5)</p>` +
+    (list.slice(0, 5).map(x => `<div class="arow"><span>${x[0]}<small>${x[2]} · พบ ${x[3]}%</small></span>${bar(level(x[4]))}<b>${level(x[4]).toFixed(1)}</b></div>`).join("") || "<p>ไม่พบสารที่แรงพอจะได้กลิ่น</p>") +
+    `<div class="gcone"><p class="help"><b>คนชิมบอกว่า</b> (คะแนน 0–5)</p>` + (taste ? `<table class="taste"><tr><th></th><th>ชาใส</th><th>ลาเต้</th></tr>${Object.entries(taste).filter(([, v]) => v[0] || v[1]).map(([k, v]) => `<tr><th>${k}</th>${v.map(n => `<td><span>${bar(n)}<b>${n || "–"}</b></span></td>`).join("")}</tr>`).join("")}</table>` : "<p>ตัวอย่างนี้ไม่มีผลชิมใน Excel</p>") + "</div>";
+}
+$("smells").onclick = e => { const b = e.target.closest("button"); if (!b) return; const {c, g} = b.dataset; aGroup = g && !(g === aGroup && (!c || c === aTea)) ? g : ""; if (c) aTea = c; aroma(); };
+$("gctab").onclick = e => { const b = e.target.closest("button"); if (!b) return; $("gctab").querySelectorAll("button").forEach(x => x.setAttribute("aria-pressed", x === b)); $("gcfound").hidden = b.value !== "found"; $("gcaroma").hidden = b.value !== "aroma"; };
+aroma();
 
 // ---------- เมนูและหน้า ----------
 const MENU = [["ทดลองใช้", [["predict", "ทำนายจากไฟล์", "ใส่ไฟล์จากเครื่อง eNose แล้วดูว่าโมเดลทายว่าเป็นชาอะไร"]]],
-  ["ดูข้อมูล", [["map", "ความคล้ายกันของกลิ่น (PCA)", ""], ["signal", "สัญญาณเซนเซอร์", ""], ["gc", "สารจาก GC-MS", ""]]],
+  ["ดูข้อมูล", [["map", "ความคล้ายกันของกลิ่น (PCA)", ""], ["signal", "สัญญาณเซนเซอร์", ""], ["gc", "สารและกลิ่นจาก GC-MS", ""]]],
   ["ผลของโมเดล", [["model", "ความแม่นยำ", "เทียบทุกวิธีที่ลอง ด้วยขวดที่โมเดลไม่เคยเห็น"], ["quiz", "ทายถูกและผิดตรงไหน", ""], ["sensor", "เซนเซอร์ที่สำคัญ", ""], ["blend", "ชาผสม", ""], ["limit", "ข้อจำกัด", "อ่านก่อนนำผลไปใช้"]]]];
 const PAGES = MENU.flatMap(m => m[1]);
 function show(id) {
